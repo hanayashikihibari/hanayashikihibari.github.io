@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff6fa">
+  <meta name="description" content="花屋敷云雀的个人小站。项目下载、历史版本、更新日志和社交主页。">
+  <title>花屋敷云雀 · Hibari</title>
+  <link rel="icon" href="./assets/lark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="./assets/portrait-9ba6e3cb.webp">
+  <link rel="preload" as="font" href="./assets/hand.woff" type="font/woff" crossorigin>
+  <script>try{if(localStorage.getItem('hibari-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13.2A9.5 9.5 0 1 1 10.8 3 7.9 7.9 0 0 0 21 13.2Z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l11-2.5v12"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="15.5" rx="3" ry="2.5"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 17.5V6a2 2 0 0 1 2-2h4l2.5 2.7H18a2 2 0 0 1 2 2V10"/><path d="M5.6 12a2.2 2.2 0 0 1 2.1-1.7h12.5c1.3 0 1.9.8 1.5 2.2l-1.6 5.9a2.3 2.3 0 0 1-2.2 1.6H5a2 2 0 0 1-1.9-2.7Z"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 4v5h5M3.4 9a9 9 0 1 1 .8 8.1"/><path d="M12 7.5V12l3.1 2"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M3.5 15v4q0 2 2 2h13q2 0 2-2v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+      <symbol id="i-petals" viewBox="0 0 56 46"><path d="M49 39C32 41 23 35 15 24l2.6-2.2L17 18c16 1 25 8 32 21Z" fill="#FFAAC5"/><path d="M48 25C41 20 38 12 40 3l2.7.7L45 2q10 13 3 23Z" fill="#FFD0DC"/><path d="M23 43C15 45 7 44 1 39l1.7-1.8L2 35q13-1 21 8Z" fill="#FFDAE6"/></symbol>
+    </defs>
+  </svg>
+  <header id="topbar">
+    <div class="bar-inner">
+      <a class="brand" href="#home" aria-label="花屋敷云雀 · 首页"><img src="./assets/lark.svg" alt="" width="47" height="43">Hibari</a>
+      <nav id="navigation" aria-label="主导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#projects">项目下载</a>
+        <a href="#updates">更新日志</a>
+      </nav>
+      <div class="tools">
+        <button class="circle" id="music" type="button" aria-label="播放背景音乐" title="播放背景音乐" aria-pressed="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-music"/></svg>
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </button>
+        <button class="circle" id="theme" type="button" aria-label="切换到深色模式" title="切换到深色模式">
+          <svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="circle" id="menu" type="button" aria-controls="navigation" aria-label="展开导航" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="my-name">
+      <svg aria-hidden="true" class="thread thread-left" viewBox="0 0 300 262">
+        <path d="M-5 42C69 60 40 166 109 176C167 184 158 130 129 152C104 171 184 257 259 199" stroke-dasharray="6 8"/>
+        <path d="M254 185C240 164 265 159 271 178C281 151 310 164 291 186L272 204Z"/>
+        <path d="M68 117L74 132L88 135L74 141L71 155L65 141L50 138L64 132Z" class="glint"/>
+      </svg>
+      <svg aria-hidden="true" class="thread thread-right" viewBox="0 0 212 265">
+        <path d="M216 12C92 48 118 161 161 125C189 99 81 77 44 193" stroke-dasharray="6 8"/>
+        <path class="glint" d="M39 206Q39 230 17 234Q39 236 41 260Q42 236 64 232Q42 230 39 206Z"/>
+        <path d="M75 186Q75 199 62 202Q75 203 76 216Q78 203 90 201Q77 200 75 186Z"/>
+      </svg>
+      <div class="portrait" aria-hidden="true">
+        <div class="print">
+          <img fetchpriority="high" src="./assets/portrait-9ba6e3cb.webp" width="950" height="1536" alt="">
+          <span class="bow"></span>
+        </div>
+        <svg class="twinkle" viewBox="0 0 50 56"><path d="M31 1Q29 19 15 22Q30 25 31 43Q33 25 48 22Q33 19 31 1Z"/><path d="M10 31Q9 41 1 43Q9 45 10 55Q11 45 19 43Q11 41 10 31Z"/></svg>
+        <svg class="heart" viewBox="0 0 40 34"><path d="M19 30C2 16 2 7 9 6q7-1 10 11C23 3 32 0 35 7q4 9-16 23Z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="hero-inner">
+        <div class="greeting">你好呀，我是<svg viewBox="0 0 40 34" aria-hidden="true"><path d="m5 19 4-14m7 17L28 9m-6 20 13-3.5" fill="none" stroke-linecap="round" stroke="currentColor" stroke-width="4.5"/></svg></div>
+        <h1 id="my-name">花屋敷<span>云雀<svg class="underline" viewBox="0 0 202 24" preserveAspectRatio="none" aria-hidden="true"><path d="M5 17Q79 -1 198 9Q93 5 41 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/></svg></span><svg class="spark" viewBox="0 0 69 72" aria-hidden="true"><path d="M23 4C22 19 17 24 4 27c13 2 17 7 19 22 3-15 6-20 20-23C30 24 25 19 23 4Z" fill="#ffc4d9" stroke="#f094b4" stroke-width="2.5" stroke-linejoin="round"/><path d="M52 36c-2 10-5 13-14 15 9 2 12 6 14 16 1-10 4-14 13-16-9-2-12-5-13-15Z" fill="none" stroke="#efa0bd" stroke-width="3.5" stroke-linejoin="round"/></svg></h1>
+        <p class="signature" lang="en">Hanayashiki Hibari <svg viewBox="0 0 40 34" aria-hidden="true"><path d="M19 30C2 16 2 7 9 6q7-1 10 11C23 3 32 0 35 7q4 9-16 23Z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+        <div class="actions">
+          <a class="cta primary" href="#projects"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg>项目下载</a>
+          <a class="cta secondary" href="#updates"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg>更新日志</a>
+        </div>
+        <div class="socials" aria-label="社交主页">
+          <a href="https://x.com/yakouu1" target="_blank" rel="noopener noreferrer" aria-label="X（Twitter）@yakouu1，打开新标签页" title="X / Twitter · @yakouu1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.7 8.8L23.4 22h-7.1l-5.6-7.2L4.3 22H1.1l8.2-9.4L.6 2h7.3l5.2 6.7L18.9 2Zm-1.1 18h1.8L6.9 3.9h-2Z"/></svg>@yakouu1
+          </a>
+          <span aria-hidden="true"></span>
+          <a href="https://github.com/queyun256-bot" target="_blank" rel="noopener noreferrer" aria-label="GitHub @queyun256-bot，打开新标签页" title="GitHub · @queyun256-bot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7A11.6 11.6 0 0 0 8.34 23.3c.58.1.79-.25.79-.56v-2.17c-3.24.7-3.92-1.38-3.92-1.38-.53-1.35-1.29-1.71-1.29-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.72 1.26 3.39.96.1-.75.4-1.26.74-1.55-2.58-.3-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.49.12-3.08 0 0 .98-.32 3.2 1.19 1.86-.51 3.92-.51 5.82 0 2.22-1.51 3.2-1.19 3.2-1.19.63 1.59.23 2.78.11 3.08.75.81 1.19 1.85 1.19 3.12 0 4.46-2.71 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.22c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>queyun256-bot
+          </a>
+        </div>
+        <div class="email-line">
+          <a href="mailto:queyun256@gmail.com" title="给云雀写邮件"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></svg><span id="mail-address">queyun256@gmail.com</span></a>
+          <button id="copy-mail" type="button" aria-label="复制邮箱地址" title="复制邮箱地址"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2.4"/><path d="M4.5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v.5"/></svg><svg class="icon copied" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg></button>
+        </div>
+      </div>
+      <svg class="shore" aria-hidden="true" viewBox="0 0 1440 82" preserveAspectRatio="none">
+        <path fill="currentColor" opacity=".43" d="M0 4C268 16 375 95 745 41S1226 7 1440 44V82H0Z"/>
+        <path fill="currentColor" opacity=".62" d="M0 47C320 10 419 17 739 54S1164 19 1440 13V82H0Z"/>
+        <path fill="currentColor" d="M0 32C306 99 457 70 734 42S1167 88 1440 24V82H0Z"/>
+      </svg>
+    </section>
+    <div class="catalog">
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title" class="heading"><svg aria-hidden="true"><use href="#i-petals"/></svg>项目下载<svg aria-hidden="true"><use href="#i-petals"/></svg></h2>
+        <div class="content" id="project-list" aria-live="polite"><p class="status">正在读取项目…</p></div>
+      </section>
+      <section id="updates" class="section" aria-labelledby="updates-title">
+        <h2 id="updates-title" class="heading"><svg aria-hidden="true"><use href="#i-petals"/></svg>更新日志<svg aria-hidden="true"><use href="#i-petals"/></svg></h2>
+        <div class="content" id="release-list" aria-live="polite"><p class="status">正在读取版本记录…</p></div>
+      </section>
+      <noscript>启用 JavaScript 后即可查看项目及版本记录。</noscript>
+    </div>
+  </main>
+  <footer><a href="#home" class="brand" aria-label="回到首页"><img src="./assets/lark.svg" width="42" height="37" alt="">Hibari</a><p>© 2026 花屋敷云雀</p></footer>
+  <audio loop preload="none" id="song" src="./assets/breeze.mp3"></audio>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>
