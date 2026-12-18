@@ -1,0 +1,5 @@
+{
+  "service": "LibStudio application update hosting",
+  "probe": "connectivity-only",
+  "releaseAvailable": false
+}
